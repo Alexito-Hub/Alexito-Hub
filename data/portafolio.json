@@ -1038,13 +1038,13 @@
               "id": "alg-sem-14",
               "numero": 14,
               "semana": "Semana 14",
-              "nombre": "Arboles: almacen comercial con BST — 15 operaciones",
-              "tema": "Gestion y busqueda de productos con arbol binario de busqueda e interfaz grafica — informe tecnico en 16 infografias",
+              "nombre": "Arboles: 3 proyectos con BST (almacen, expedientes academicos, estudio juridico)",
+              "tema": "Gestion y busqueda con arbol binario de busqueda e interfaz grafica · 62 infografias (informes, manuales y operaciones)",
               "tipo": "imagenes",
               "releaseUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/tag/semana14-algoritmos",
               "codigoUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/Semana14_alexito.zip",
               "baseUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/",
-              "resumenChatbot": "Semana 14 de Algoritmos: Arboles. Proyecto 1, sistema de gestion y busqueda de productos para un almacen comercial: aplicacion de escritorio en Java con interfaz grafica y arquitectura Modelo - DAO - Vista. Cada producto (codigo, nombre, categoria, marca, precio, stock, fecha de registro) se guarda en un arbol binario de busqueda ordenado por codigo (izquierda menores, derecha mayores). 15 operaciones: registrar, insertar, buscar, actualizar, eliminar (hoja, un hijo, dos hijos), recorridos inorden, preorden y postorden, codigo menor y mayor, reporte ascendente (inorden), stock menor a un limite y valor total del inventario (suma de precio x stock). 16 infografias: informe tecnico + una por operacion. Version Alexito Java 17 (Swing, tema oscuro), codigo en Semana14_alexito.zip.",
+              "resumenChatbot": "Semana 14 de Algoritmos: Arboles. Proyecto 1, sistema de gestion y busqueda de productos para un almacen comercial: aplicacion de escritorio en Java con interfaz grafica y arquitectura Modelo - DAO - Vista. Cada producto (codigo, nombre, categoria, marca, precio, stock, fecha de registro) se guarda en un arbol binario de busqueda ordenado por codigo (izquierda menores, derecha mayores). 15 operaciones: registrar, insertar, buscar, actualizar, eliminar (hoja, un hijo, dos hijos), recorridos inorden, preorden y postorden, codigo menor y mayor, reporte ascendente (inorden), stock menor a un limite y valor total del inventario (suma de precio x stock). 16 infografias: informe tecnico + una por operacion. Proyecto 2, sistema de gestion de expedientes academicos: estudiantes en un BST por codigo con busqueda por DNI, recorridos, rango de codigos, reportes por carrera y ciclo, promedios y altura. 21 infografias (informe, manual y 19 operaciones). Proyecto 3, estudio juridico: expedientes de casos legales en un BST por codigo con cliente (DNI o RUC), abogado, tipo de proceso, 5 estados procesales con historial de cambios, audiencias proximas, rango, conteo por estado, reporte por tipo, altura y busqueda complementaria. 25 infografias (informe, manual y 23 operaciones). Version Alexito Java 17 (Swing, tema oscuro), codigo en Semana14_alexito.zip.",
               "explicacionTecnica": "Version Alexito Java 17: ProductoDAO iterativo (sin recursion); recorridos con pilas ArrayDeque; al eliminar un nodo con dos hijos sube el predecesor inorden (el mayor de la izquierda). Producto es un record, buscar devuelve Optional y los reportes usan streams. VentanaAlmacen muestra el arbol y una consola de entrada y salida.",
               "ejercicios": [
                 {
@@ -1068,6 +1068,64 @@
                     "reporteAscendente  ·  Reporte ascendente",
                     "stockMenorA  ·  Stock menor a un limite",
                     "valorInventario  ·  Valor total del inventario"
+                  ]
+                },
+                {
+                  "numero": "02",
+                  "titulo": "Proyecto 2 (Expedientes academicos con BST)",
+                  "tema": "Sistema de gestion de expedientes academicos de estudiantes con arbol binario de busqueda",
+                  "explicacion": "Proyecto NetBeans ExpedientesAcademicos (Modelo/Expediente (record), DAO/ExpedienteDAO (iterativo, indice DNI), Vista/VentanaExpedientes, Vista/LienzoArbol, Vista/App). Incluye informe tecnico, manual de usuario y una infografia por operacion con el grafico del arbol, la captura real de la ventana, la entrada y salida reales y el codigo explicado linea por linea.",
+                  "metodos": [
+                    "registrar  ·  Registrar un estudiante",
+                    "insertar  ·  Insertar en el arbol (BST)",
+                    "buscar  ·  Buscar por codigo institucional",
+                    "buscarPorDni  ·  Buscar por DNI (indice HashMap)",
+                    "actualizar  ·  Actualizar un expediente",
+                    "eliminar  ·  Eliminar un expediente",
+                    "inorden  ·  Recorrido inorden",
+                    "preorden  ·  Recorrido preorden",
+                    "postorden  ·  Recorrido postorden",
+                    "ascendente  ·  Orden ascendente por codigo",
+                    "minimo  ·  Estudiante de codigo menor",
+                    "maximo  ·  Estudiante de codigo mayor",
+                    "registrarNota  ·  Registrar calificaciones",
+                    "promedios  ·  Promedio de cada estudiante",
+                    "promedioMenorA  ·  Promedio inferior a un valor",
+                    "porCarrera  ·  Reporte por carrera profesional",
+                    "porEstado  ·  Reporte por estado academico",
+                    "total  ·  Cantidad total de estudiantes",
+                    "alturaYNodos  ·  Altura y cantidad de nodos"
+                  ]
+                },
+                {
+                  "numero": "03",
+                  "titulo": "Proyecto 3 (Estudio juridico con BST)",
+                  "tema": "Gestion y seguimiento de denuncias y casos legales de un estudio juridico con arbol binario de busqueda",
+                  "explicacion": "Proyecto NetBeans ExpedientesJuridicos (Modelo/Expediente (record), Cliente, Abogado, enums EstadoProcesal y TipoProceso, DAO/ExpedienteDAO (iterativo, indice DNI/RUC), Vista/VentanaJuridico, Vista/LienzoArbol, Vista/App). Incluye informe tecnico, manual de usuario y una infografia por operacion con el grafico del arbol, la captura real de la ventana, la entrada y salida reales y el codigo explicado linea por linea.",
+                  "metodos": [
+                    "registrar  ·  Registrar un expediente",
+                    "insertar  ·  Insertar en el arbol (BST)",
+                    "buscar  ·  Buscar un expediente por codigo",
+                    "buscarPorDocumento  ·  Buscar por DNI o RUC (indice)",
+                    "actualizar  ·  Actualizar un expediente",
+                    "eliminar  ·  Eliminar: nodo hoja",
+                    "eliminar  ·  Eliminar: nodo con un hijo",
+                    "eliminar  ·  Eliminar: nodo con dos hijos",
+                    "cambiarEstado  ·  Registrar cambios de estado",
+                    "inorden  ·  Recorrido inorden",
+                    "preorden  ·  Recorrido preorden",
+                    "postorden  ·  Recorrido postorden",
+                    "ascendente  ·  Orden ascendente por codigo",
+                    "minimo  ·  Expediente de codigo menor",
+                    "maximo  ·  Expediente de codigo mayor",
+                    "rango  ·  Expedientes en un rango de codigos",
+                    "audienciasProximas  ·  Audiencias proximas",
+                    "porEstado  ·  Expedientes por estado procesal",
+                    "porAbogado  ·  Expedientes por abogado",
+                    "cantidadPorEstado  ·  Cantidad de expedientes por estado",
+                    "reportePorTipo  ·  Reporte por tipo de proceso",
+                    "altura  ·  Altura y total de expedientes",
+                    "busquedaComplementaria  ·  Busqueda complementaria"
                   ]
                 }
               ],
@@ -1196,6 +1254,362 @@
                   "metodoNumero": 15,
                   "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/01-M15.png",
                   "indiceGlobal": 15
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Informe tecnico",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-INF.png",
+                  "indiceGlobal": 16
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Manual de usuario",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-MAN.png",
+                  "indiceGlobal": 17
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 1: registrar  ·  Registrar un estudiante",
+                  "metodo": "registrar  ·  Registrar un estudiante",
+                  "ejercicio": "02",
+                  "metodoNumero": 1,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M1.png",
+                  "indiceGlobal": 18
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 2: insertar  ·  Insertar en el arbol (BST)",
+                  "metodo": "insertar  ·  Insertar en el arbol (BST)",
+                  "ejercicio": "02",
+                  "metodoNumero": 2,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M2.png",
+                  "indiceGlobal": 19
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 3: buscar  ·  Buscar por codigo institucional",
+                  "metodo": "buscar  ·  Buscar por codigo institucional",
+                  "ejercicio": "02",
+                  "metodoNumero": 3,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M3.png",
+                  "indiceGlobal": 20
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 4: buscarPorDni  ·  Buscar por DNI (indice HashMap)",
+                  "metodo": "buscarPorDni  ·  Buscar por DNI (indice HashMap)",
+                  "ejercicio": "02",
+                  "metodoNumero": 4,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M4.png",
+                  "indiceGlobal": 21
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 5: actualizar  ·  Actualizar un expediente",
+                  "metodo": "actualizar  ·  Actualizar un expediente",
+                  "ejercicio": "02",
+                  "metodoNumero": 5,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M5.png",
+                  "indiceGlobal": 22
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 6: eliminar  ·  Eliminar un expediente",
+                  "metodo": "eliminar  ·  Eliminar un expediente",
+                  "ejercicio": "02",
+                  "metodoNumero": 6,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M6.png",
+                  "indiceGlobal": 23
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 7: inorden  ·  Recorrido inorden",
+                  "metodo": "inorden  ·  Recorrido inorden",
+                  "ejercicio": "02",
+                  "metodoNumero": 7,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M7.png",
+                  "indiceGlobal": 24
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 8: preorden  ·  Recorrido preorden",
+                  "metodo": "preorden  ·  Recorrido preorden",
+                  "ejercicio": "02",
+                  "metodoNumero": 8,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M8.png",
+                  "indiceGlobal": 25
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 9: postorden  ·  Recorrido postorden",
+                  "metodo": "postorden  ·  Recorrido postorden",
+                  "ejercicio": "02",
+                  "metodoNumero": 9,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M9.png",
+                  "indiceGlobal": 26
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 10: ascendente  ·  Orden ascendente por codigo",
+                  "metodo": "ascendente  ·  Orden ascendente por codigo",
+                  "ejercicio": "02",
+                  "metodoNumero": 10,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M10.png",
+                  "indiceGlobal": 27
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 11: minimo  ·  Estudiante de codigo menor",
+                  "metodo": "minimo  ·  Estudiante de codigo menor",
+                  "ejercicio": "02",
+                  "metodoNumero": 11,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M11.png",
+                  "indiceGlobal": 28
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 12: maximo  ·  Estudiante de codigo mayor",
+                  "metodo": "maximo  ·  Estudiante de codigo mayor",
+                  "ejercicio": "02",
+                  "metodoNumero": 12,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M12.png",
+                  "indiceGlobal": 29
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 13: registrarNota  ·  Registrar calificaciones",
+                  "metodo": "registrarNota  ·  Registrar calificaciones",
+                  "ejercicio": "02",
+                  "metodoNumero": 13,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M13.png",
+                  "indiceGlobal": 30
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 14: promedios  ·  Promedio de cada estudiante",
+                  "metodo": "promedios  ·  Promedio de cada estudiante",
+                  "ejercicio": "02",
+                  "metodoNumero": 14,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M14.png",
+                  "indiceGlobal": 31
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 15: promedioMenorA  ·  Promedio inferior a un valor",
+                  "metodo": "promedioMenorA  ·  Promedio inferior a un valor",
+                  "ejercicio": "02",
+                  "metodoNumero": 15,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M15.png",
+                  "indiceGlobal": 32
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 16: porCarrera  ·  Reporte por carrera profesional",
+                  "metodo": "porCarrera  ·  Reporte por carrera profesional",
+                  "ejercicio": "02",
+                  "metodoNumero": 16,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M16.png",
+                  "indiceGlobal": 33
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 17: porEstado  ·  Reporte por estado academico",
+                  "metodo": "porEstado  ·  Reporte por estado academico",
+                  "ejercicio": "02",
+                  "metodoNumero": 17,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M17.png",
+                  "indiceGlobal": 34
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 18: total  ·  Cantidad total de estudiantes",
+                  "metodo": "total  ·  Cantidad total de estudiantes",
+                  "ejercicio": "02",
+                  "metodoNumero": 18,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M18.png",
+                  "indiceGlobal": 35
+                },
+                {
+                  "nombre": "Proyecto 2 (Expedientes academicos con BST) - Método 19: alturaYNodos  ·  Altura y cantidad de nodos",
+                  "metodo": "alturaYNodos  ·  Altura y cantidad de nodos",
+                  "ejercicio": "02",
+                  "metodoNumero": 19,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/02-M19.png",
+                  "indiceGlobal": 36
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Informe tecnico",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-INF.png",
+                  "indiceGlobal": 37
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Manual de usuario",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-MAN.png",
+                  "indiceGlobal": 38
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 1: registrar  ·  Registrar un expediente",
+                  "metodo": "registrar  ·  Registrar un expediente",
+                  "ejercicio": "03",
+                  "metodoNumero": 1,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M1.png",
+                  "indiceGlobal": 39
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 2: insertar  ·  Insertar en el arbol (BST)",
+                  "metodo": "insertar  ·  Insertar en el arbol (BST)",
+                  "ejercicio": "03",
+                  "metodoNumero": 2,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M2.png",
+                  "indiceGlobal": 40
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 3: buscar  ·  Buscar un expediente por codigo",
+                  "metodo": "buscar  ·  Buscar un expediente por codigo",
+                  "ejercicio": "03",
+                  "metodoNumero": 3,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M3.png",
+                  "indiceGlobal": 41
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 4: buscarPorDocumento  ·  Buscar por DNI o RUC (indice)",
+                  "metodo": "buscarPorDocumento  ·  Buscar por DNI o RUC (indice)",
+                  "ejercicio": "03",
+                  "metodoNumero": 4,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M4.png",
+                  "indiceGlobal": 42
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 5: actualizar  ·  Actualizar un expediente",
+                  "metodo": "actualizar  ·  Actualizar un expediente",
+                  "ejercicio": "03",
+                  "metodoNumero": 5,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M5.png",
+                  "indiceGlobal": 43
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 6: eliminar  ·  Eliminar: nodo hoja",
+                  "metodo": "eliminar  ·  Eliminar: nodo hoja",
+                  "ejercicio": "03",
+                  "metodoNumero": 6,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M6.png",
+                  "indiceGlobal": 44
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 7: eliminar  ·  Eliminar: nodo con un hijo",
+                  "metodo": "eliminar  ·  Eliminar: nodo con un hijo",
+                  "ejercicio": "03",
+                  "metodoNumero": 7,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M7.png",
+                  "indiceGlobal": 45
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 8: eliminar  ·  Eliminar: nodo con dos hijos",
+                  "metodo": "eliminar  ·  Eliminar: nodo con dos hijos",
+                  "ejercicio": "03",
+                  "metodoNumero": 8,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M8.png",
+                  "indiceGlobal": 46
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 9: cambiarEstado  ·  Registrar cambios de estado",
+                  "metodo": "cambiarEstado  ·  Registrar cambios de estado",
+                  "ejercicio": "03",
+                  "metodoNumero": 9,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M9.png",
+                  "indiceGlobal": 47
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 10: inorden  ·  Recorrido inorden",
+                  "metodo": "inorden  ·  Recorrido inorden",
+                  "ejercicio": "03",
+                  "metodoNumero": 10,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M10.png",
+                  "indiceGlobal": 48
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 11: preorden  ·  Recorrido preorden",
+                  "metodo": "preorden  ·  Recorrido preorden",
+                  "ejercicio": "03",
+                  "metodoNumero": 11,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M11.png",
+                  "indiceGlobal": 49
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 12: postorden  ·  Recorrido postorden",
+                  "metodo": "postorden  ·  Recorrido postorden",
+                  "ejercicio": "03",
+                  "metodoNumero": 12,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M12.png",
+                  "indiceGlobal": 50
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 13: ascendente  ·  Orden ascendente por codigo",
+                  "metodo": "ascendente  ·  Orden ascendente por codigo",
+                  "ejercicio": "03",
+                  "metodoNumero": 13,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M13.png",
+                  "indiceGlobal": 51
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 14: minimo  ·  Expediente de codigo menor",
+                  "metodo": "minimo  ·  Expediente de codigo menor",
+                  "ejercicio": "03",
+                  "metodoNumero": 14,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M14.png",
+                  "indiceGlobal": 52
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 15: maximo  ·  Expediente de codigo mayor",
+                  "metodo": "maximo  ·  Expediente de codigo mayor",
+                  "ejercicio": "03",
+                  "metodoNumero": 15,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M15.png",
+                  "indiceGlobal": 53
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 16: rango  ·  Expedientes en un rango de codigos",
+                  "metodo": "rango  ·  Expedientes en un rango de codigos",
+                  "ejercicio": "03",
+                  "metodoNumero": 16,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M16.png",
+                  "indiceGlobal": 54
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 17: audienciasProximas  ·  Audiencias proximas",
+                  "metodo": "audienciasProximas  ·  Audiencias proximas",
+                  "ejercicio": "03",
+                  "metodoNumero": 17,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M17.png",
+                  "indiceGlobal": 55
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 18: porEstado  ·  Expedientes por estado procesal",
+                  "metodo": "porEstado  ·  Expedientes por estado procesal",
+                  "ejercicio": "03",
+                  "metodoNumero": 18,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M18.png",
+                  "indiceGlobal": 56
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 19: porAbogado  ·  Expedientes por abogado",
+                  "metodo": "porAbogado  ·  Expedientes por abogado",
+                  "ejercicio": "03",
+                  "metodoNumero": 19,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M19.png",
+                  "indiceGlobal": 57
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 20: cantidadPorEstado  ·  Cantidad de expedientes por estado",
+                  "metodo": "cantidadPorEstado  ·  Cantidad de expedientes por estado",
+                  "ejercicio": "03",
+                  "metodoNumero": 20,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M20.png",
+                  "indiceGlobal": 58
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 21: reportePorTipo  ·  Reporte por tipo de proceso",
+                  "metodo": "reportePorTipo  ·  Reporte por tipo de proceso",
+                  "ejercicio": "03",
+                  "metodoNumero": 21,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M21.png",
+                  "indiceGlobal": 59
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 22: altura  ·  Altura y total de expedientes",
+                  "metodo": "altura  ·  Altura y total de expedientes",
+                  "ejercicio": "03",
+                  "metodoNumero": 22,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M22.png",
+                  "indiceGlobal": 60
+                },
+                {
+                  "nombre": "Proyecto 3 (Estudio juridico con BST) - Método 23: busquedaComplementaria  ·  Busqueda complementaria",
+                  "metodo": "busquedaComplementaria  ·  Busqueda complementaria",
+                  "ejercicio": "03",
+                  "metodoNumero": 23,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-algoritmos/03-M23.png",
+                  "indiceGlobal": 61
                 }
               ]
             }
