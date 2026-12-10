@@ -1612,6 +1612,661 @@
                   "indiceGlobal": 61
                 }
               ]
+            },
+            {
+              "id": "alg-sem-15",
+              "numero": 15,
+              "semana": "Semana 15",
+              "nombre": "Grafos: modulos 1 y 2 y 3 proyectos (rutas interurbanas, relaciones academicas, red logistica)",
+              "tema": "Representacion y operaciones con grafos, BFS, DFS y Dijkstra · 68 infografias",
+              "tipo": "imagenes",
+              "releaseUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/tag/semana15-algoritmos",
+              "codigoUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/Semana15_alexito.zip",
+              "baseUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/",
+              "resumenChatbot": "Semana 15 de Algoritmos (guia \"Semana 14 - Grafos, representacion y operaciones\"). Dos infografias de modulo: Modulo 1 fundamentos (G = (V, E), orden, tamano, grado, vertice aislado, adyacencia, lazo, aristas paralelas, camino, ciclo, suma de grados = 2|E|, matriz y lista de adyacencia) y Modulo 2 tipos (dirigido con grado de entrada y salida, ponderado con pesos, las 4 combinaciones), con las respuestas de sus evaluaciones. Tres proyectos de consola con menu y arquitectura Modelo - DAO - Vista: Proyecto 1 rutas interurbanas (grafo no dirigido y ponderado en km: ciudades y carreteras, grado, aisladas, conexion directa, BFS, DFS, rutas disponibles, mejor alternativa y distancia de una ruta; 20 infografias), Proyecto 2 relaciones academicas (grafo no dirigido y no ponderado: companeros, relaciones compartidas, grados, mas conectado, aislados, grupos conectados, ruta mas corta, BFS, DFS, recomendaciones por companeros en comun, sugerencias para aislados, grupos de colaboracion en triangulo y justificacion; 22 infografias) y Proyecto 3 red logistica (grafo dirigido y ponderado con km, costo y tiempo, matriz y lista de adyacencia, entrantes y salientes, BFS, DFS, Dijkstra por cada criterio, no alcanzables, impacto de cortar una ruta y reportes; 24 infografias). Cada infografia dibuja el grafo, muestra la entrada y salida real de la consola y explica el codigo linea por linea. Version Alexito Java 17, codigo en Semana15_alexito.zip.",
+              "explicacionTecnica": "Version Alexito Java 17: records para vertices y aristas, Optional en busquedas y eliminaciones, streams en reportes; BFS con ArrayDeque como cola y DFS iterativo con pila; en la red logistica la matriz guarda el objeto Ruta (null = sin ruta), el enum Criterio sabe que peso leer y Dijkstra usa PriorityQueue.",
+              "ejercicios": [
+                {
+                  "numero": "00",
+                  "titulo": "Modulos de la guia (Grafos)",
+                  "tema": "Infografia de cada modulo con las respuestas de su evaluacion",
+                  "explicacion": "Modulo 1: fundamentos de grafos. Modulo 2: tipos de grafos. Incluyen las respuestas de la evaluacion de cada modulo.",
+                  "metodos": [
+                    "Modulo 1",
+                    "Modulo 2"
+                  ]
+                },
+                {
+                  "numero": "01",
+                  "titulo": "Proyecto 1 (Rutas interurbanas con grafos)",
+                  "tema": "Grafo no dirigido y ponderado (km) con lista de adyacencia, BFS, DFS y rutas alternativas",
+                  "explicacion": "Proyecto NetBeans RutasTransporte (Modelo/Ciudad y Modelo/Carretera (records), DAO/RedVialDAO, Vista/MenuOpciones, Vista/Principal). Cada infografia dibuja el grafo, muestra la entrada y salida real de la consola y explica el codigo linea por linea.",
+                  "metodos": [
+                    "registrarCiudad  ·  Registrar ciudad",
+                    "buscar  ·  Buscar por codigo",
+                    "buscarPorNombre  ·  Buscar por nombre",
+                    "modificarCiudad  ·  Modificar ciudad",
+                    "eliminarCiudad  ·  Eliminar ciudad",
+                    "ciudades  ·  Mostrar ciudades",
+                    "conectar  ·  Registrar carretera",
+                    "cambiarKm  ·  Modificar distancia",
+                    "desconectar  ·  Eliminar carretera",
+                    "vecinas  ·  Ciudades conectadas",
+                    "listaAdyacencia  ·  Lista de adyacencia",
+                    "grado  ·  Grado de una ciudad",
+                    "aisladas  ·  Ciudades aisladas",
+                    "adyacentes  ·  Conexion directa",
+                    "conexiones  ·  Conexiones de una ciudad",
+                    "bfs  ·  Recorrido BFS",
+                    "dfs  ·  Recorrido DFS",
+                    "rutas  ·  Rutas disponibles",
+                    "alternativas  ·  Mejor alternativa",
+                    "km  ·  Distancia total de una ruta"
+                  ]
+                },
+                {
+                  "numero": "02",
+                  "titulo": "Proyecto 2 (Relaciones academicas con grafos)",
+                  "tema": "Grafo no dirigido y no ponderado: analisis de la red y recomendaciones de companeros",
+                  "explicacion": "Proyecto NetBeans RelacionesAcademicas (Modelo/Estudiante y Modelo/Recomendacion (records), DAO/RedAcademicaDAO, Vista/MenuOpciones, Vista/Principal). Cada infografia dibuja el grafo, muestra la entrada y salida real de la consola y explica el codigo linea por linea.",
+                  "metodos": [
+                    "registrar  ·  Registrar estudiante",
+                    "buscar  ·  Buscar por codigo",
+                    "buscarPorNombre  ·  Buscar por nombre",
+                    "modificar  ·  Modificar estudiante",
+                    "eliminar  ·  Eliminar estudiante",
+                    "estudiantes  ·  Mostrar estudiantes",
+                    "relacionar  ·  Registrar relacion",
+                    "separar  ·  Eliminar relacion",
+                    "companeros  ·  Companeros de un estudiante",
+                    "compartidos  ·  Relaciones compartidas",
+                    "grado  ·  Grado de cada estudiante",
+                    "masConectados  ·  Mayor numero de conexiones",
+                    "aislados  ·  Estudiantes aislados",
+                    "enComun  ·  Companeros en comun",
+                    "componentes  ·  Grupos conectados",
+                    "camino  ·  Ruta entre dos estudiantes",
+                    "bfs  ·  Recorrido BFS",
+                    "dfs  ·  Recorrido DFS",
+                    "recomendar  ·  Recomendar companeros",
+                    "sinConexiones  ·  Sugerencias para aislados",
+                    "equipos  ·  Grupos de colaboracion",
+                    "justificacion  ·  Justificar recomendacion"
+                  ]
+                },
+                {
+                  "numero": "03",
+                  "titulo": "Proyecto 3 (Red logistica con Dijkstra)",
+                  "tema": "Grafo dirigido y ponderado (km, costo, tiempo) con matriz y lista de adyacencia, recorridos y Dijkstra",
+                  "explicacion": "Proyecto NetBeans RedLogistica (Modelo/Instalacion y Modelo/Ruta (records con enum), DAO/RedLogisticaDAO, Vista/MenuOpciones, Vista/Principal). Cada infografia dibuja el grafo dirigido, muestra la entrada y salida real de la consola y explica el codigo linea por linea.",
+                  "metodos": [
+                    "agregar  ·  Registrar instalacion",
+                    "buscar  ·  Buscar instalacion",
+                    "modificar  ·  Modificar instalacion",
+                    "quitar  ·  Eliminar instalacion",
+                    "instalaciones  ·  Mostrar instalaciones",
+                    "conectar  ·  Registrar ruta",
+                    "repesar  ·  Modificar pesos",
+                    "cortar  ·  Eliminar ruta",
+                    "caminos  ·  Rutas alternativas",
+                    "matriz  ·  Matriz de adyacencia",
+                    "lista  ·  Lista de adyacencia",
+                    "entrantes / salientes  ·  Entrantes y salientes",
+                    "gradoIn / gradoOut  ·  Grados de entrada y salida",
+                    "aisladas  ·  Instalaciones aisladas",
+                    "bfs  ·  Recorrido BFS",
+                    "dfs  ·  Recorrido DFS",
+                    "dijkstra  ·  Ruta optima (Dijkstra)",
+                    "comparar  ·  Comparar criterios",
+                    "inalcanzables  ·  Destinos no alcanzables",
+                    "impactoCorte  ·  Impacto de cortar una ruta",
+                    "total  ·  Total de una ruta",
+                    "costos  ·  Comparar costos",
+                    "ranking  ·  Instalaciones estrategicas",
+                    "reporte  ·  Reporte general"
+                  ]
+                }
+              ],
+              "imagenes": [
+                {
+                  "nombre": "Modulos de la guia - Modulo 1: Fundamentos: G = (V, E), orden, tamano, grado, caminos, ciclos y suma de grados",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/MODULO-1.png",
+                  "indiceGlobal": 0
+                },
+                {
+                  "nombre": "Modulos de la guia - Modulo 2: Tipos: dirigido / no dirigido, ponderado / no ponderado y sus 4 combinaciones",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/MODULO-2.png",
+                  "indiceGlobal": 1
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 1: registrarCiudad  ·  Registrar ciudad",
+                  "metodo": "registrarCiudad  ·  Registrar ciudad",
+                  "ejercicio": "01",
+                  "metodoNumero": 1,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M1.png",
+                  "indiceGlobal": 2
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 2: buscar  ·  Buscar por codigo",
+                  "metodo": "buscar  ·  Buscar por codigo",
+                  "ejercicio": "01",
+                  "metodoNumero": 2,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M2.png",
+                  "indiceGlobal": 3
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 3: buscarPorNombre  ·  Buscar por nombre",
+                  "metodo": "buscarPorNombre  ·  Buscar por nombre",
+                  "ejercicio": "01",
+                  "metodoNumero": 3,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M3.png",
+                  "indiceGlobal": 4
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 4: modificarCiudad  ·  Modificar ciudad",
+                  "metodo": "modificarCiudad  ·  Modificar ciudad",
+                  "ejercicio": "01",
+                  "metodoNumero": 4,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M4.png",
+                  "indiceGlobal": 5
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 5: eliminarCiudad  ·  Eliminar ciudad",
+                  "metodo": "eliminarCiudad  ·  Eliminar ciudad",
+                  "ejercicio": "01",
+                  "metodoNumero": 5,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M5.png",
+                  "indiceGlobal": 6
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 6: ciudades  ·  Mostrar ciudades",
+                  "metodo": "ciudades  ·  Mostrar ciudades",
+                  "ejercicio": "01",
+                  "metodoNumero": 6,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M6.png",
+                  "indiceGlobal": 7
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 7: conectar  ·  Registrar carretera",
+                  "metodo": "conectar  ·  Registrar carretera",
+                  "ejercicio": "01",
+                  "metodoNumero": 7,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M7.png",
+                  "indiceGlobal": 8
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 8: cambiarKm  ·  Modificar distancia",
+                  "metodo": "cambiarKm  ·  Modificar distancia",
+                  "ejercicio": "01",
+                  "metodoNumero": 8,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M8.png",
+                  "indiceGlobal": 9
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 9: desconectar  ·  Eliminar carretera",
+                  "metodo": "desconectar  ·  Eliminar carretera",
+                  "ejercicio": "01",
+                  "metodoNumero": 9,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M9.png",
+                  "indiceGlobal": 10
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 10: vecinas  ·  Ciudades conectadas",
+                  "metodo": "vecinas  ·  Ciudades conectadas",
+                  "ejercicio": "01",
+                  "metodoNumero": 10,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M10.png",
+                  "indiceGlobal": 11
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 11: listaAdyacencia  ·  Lista de adyacencia",
+                  "metodo": "listaAdyacencia  ·  Lista de adyacencia",
+                  "ejercicio": "01",
+                  "metodoNumero": 11,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M11.png",
+                  "indiceGlobal": 12
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 12: grado  ·  Grado de una ciudad",
+                  "metodo": "grado  ·  Grado de una ciudad",
+                  "ejercicio": "01",
+                  "metodoNumero": 12,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M12.png",
+                  "indiceGlobal": 13
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 13: aisladas  ·  Ciudades aisladas",
+                  "metodo": "aisladas  ·  Ciudades aisladas",
+                  "ejercicio": "01",
+                  "metodoNumero": 13,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M13.png",
+                  "indiceGlobal": 14
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 14: adyacentes  ·  Conexion directa",
+                  "metodo": "adyacentes  ·  Conexion directa",
+                  "ejercicio": "01",
+                  "metodoNumero": 14,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M14.png",
+                  "indiceGlobal": 15
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 15: conexiones  ·  Conexiones de una ciudad",
+                  "metodo": "conexiones  ·  Conexiones de una ciudad",
+                  "ejercicio": "01",
+                  "metodoNumero": 15,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M15.png",
+                  "indiceGlobal": 16
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 16: bfs  ·  Recorrido BFS",
+                  "metodo": "bfs  ·  Recorrido BFS",
+                  "ejercicio": "01",
+                  "metodoNumero": 16,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M16.png",
+                  "indiceGlobal": 17
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 17: dfs  ·  Recorrido DFS",
+                  "metodo": "dfs  ·  Recorrido DFS",
+                  "ejercicio": "01",
+                  "metodoNumero": 17,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M17.png",
+                  "indiceGlobal": 18
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 18: rutas  ·  Rutas disponibles",
+                  "metodo": "rutas  ·  Rutas disponibles",
+                  "ejercicio": "01",
+                  "metodoNumero": 18,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M18.png",
+                  "indiceGlobal": 19
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 19: alternativas  ·  Mejor alternativa",
+                  "metodo": "alternativas  ·  Mejor alternativa",
+                  "ejercicio": "01",
+                  "metodoNumero": 19,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M19.png",
+                  "indiceGlobal": 20
+                },
+                {
+                  "nombre": "Proyecto 1 (Rutas interurbanas con grafos) - Método 20: km  ·  Distancia total de una ruta",
+                  "metodo": "km  ·  Distancia total de una ruta",
+                  "ejercicio": "01",
+                  "metodoNumero": 20,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/01-M20.png",
+                  "indiceGlobal": 21
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 1: registrar  ·  Registrar estudiante",
+                  "metodo": "registrar  ·  Registrar estudiante",
+                  "ejercicio": "02",
+                  "metodoNumero": 1,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M1.png",
+                  "indiceGlobal": 22
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 2: buscar  ·  Buscar por codigo",
+                  "metodo": "buscar  ·  Buscar por codigo",
+                  "ejercicio": "02",
+                  "metodoNumero": 2,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M2.png",
+                  "indiceGlobal": 23
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 3: buscarPorNombre  ·  Buscar por nombre",
+                  "metodo": "buscarPorNombre  ·  Buscar por nombre",
+                  "ejercicio": "02",
+                  "metodoNumero": 3,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M3.png",
+                  "indiceGlobal": 24
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 4: modificar  ·  Modificar estudiante",
+                  "metodo": "modificar  ·  Modificar estudiante",
+                  "ejercicio": "02",
+                  "metodoNumero": 4,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M4.png",
+                  "indiceGlobal": 25
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 5: eliminar  ·  Eliminar estudiante",
+                  "metodo": "eliminar  ·  Eliminar estudiante",
+                  "ejercicio": "02",
+                  "metodoNumero": 5,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M5.png",
+                  "indiceGlobal": 26
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 6: estudiantes  ·  Mostrar estudiantes",
+                  "metodo": "estudiantes  ·  Mostrar estudiantes",
+                  "ejercicio": "02",
+                  "metodoNumero": 6,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M6.png",
+                  "indiceGlobal": 27
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 7: relacionar  ·  Registrar relacion",
+                  "metodo": "relacionar  ·  Registrar relacion",
+                  "ejercicio": "02",
+                  "metodoNumero": 7,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M7.png",
+                  "indiceGlobal": 28
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 8: separar  ·  Eliminar relacion",
+                  "metodo": "separar  ·  Eliminar relacion",
+                  "ejercicio": "02",
+                  "metodoNumero": 8,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M8.png",
+                  "indiceGlobal": 29
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 9: companeros  ·  Companeros de un estudiante",
+                  "metodo": "companeros  ·  Companeros de un estudiante",
+                  "ejercicio": "02",
+                  "metodoNumero": 9,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M9.png",
+                  "indiceGlobal": 30
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 10: compartidos  ·  Relaciones compartidas",
+                  "metodo": "compartidos  ·  Relaciones compartidas",
+                  "ejercicio": "02",
+                  "metodoNumero": 10,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M10.png",
+                  "indiceGlobal": 31
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 11: grado  ·  Grado de cada estudiante",
+                  "metodo": "grado  ·  Grado de cada estudiante",
+                  "ejercicio": "02",
+                  "metodoNumero": 11,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M11.png",
+                  "indiceGlobal": 32
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 12: masConectados  ·  Mayor numero de conexiones",
+                  "metodo": "masConectados  ·  Mayor numero de conexiones",
+                  "ejercicio": "02",
+                  "metodoNumero": 12,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M12.png",
+                  "indiceGlobal": 33
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 13: aislados  ·  Estudiantes aislados",
+                  "metodo": "aislados  ·  Estudiantes aislados",
+                  "ejercicio": "02",
+                  "metodoNumero": 13,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M13.png",
+                  "indiceGlobal": 34
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 14: enComun  ·  Companeros en comun",
+                  "metodo": "enComun  ·  Companeros en comun",
+                  "ejercicio": "02",
+                  "metodoNumero": 14,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M14.png",
+                  "indiceGlobal": 35
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 15: componentes  ·  Grupos conectados",
+                  "metodo": "componentes  ·  Grupos conectados",
+                  "ejercicio": "02",
+                  "metodoNumero": 15,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M15.png",
+                  "indiceGlobal": 36
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 16: camino  ·  Ruta entre dos estudiantes",
+                  "metodo": "camino  ·  Ruta entre dos estudiantes",
+                  "ejercicio": "02",
+                  "metodoNumero": 16,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M16.png",
+                  "indiceGlobal": 37
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 17: bfs  ·  Recorrido BFS",
+                  "metodo": "bfs  ·  Recorrido BFS",
+                  "ejercicio": "02",
+                  "metodoNumero": 17,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M17.png",
+                  "indiceGlobal": 38
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 18: dfs  ·  Recorrido DFS",
+                  "metodo": "dfs  ·  Recorrido DFS",
+                  "ejercicio": "02",
+                  "metodoNumero": 18,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M18.png",
+                  "indiceGlobal": 39
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 19: recomendar  ·  Recomendar companeros",
+                  "metodo": "recomendar  ·  Recomendar companeros",
+                  "ejercicio": "02",
+                  "metodoNumero": 19,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M19.png",
+                  "indiceGlobal": 40
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 20: sinConexiones  ·  Sugerencias para aislados",
+                  "metodo": "sinConexiones  ·  Sugerencias para aislados",
+                  "ejercicio": "02",
+                  "metodoNumero": 20,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M20.png",
+                  "indiceGlobal": 41
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 21: equipos  ·  Grupos de colaboracion",
+                  "metodo": "equipos  ·  Grupos de colaboracion",
+                  "ejercicio": "02",
+                  "metodoNumero": 21,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M21.png",
+                  "indiceGlobal": 42
+                },
+                {
+                  "nombre": "Proyecto 2 (Relaciones academicas con grafos) - Método 22: justificacion  ·  Justificar recomendacion",
+                  "metodo": "justificacion  ·  Justificar recomendacion",
+                  "ejercicio": "02",
+                  "metodoNumero": 22,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/02-M22.png",
+                  "indiceGlobal": 43
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 1: agregar  ·  Registrar instalacion",
+                  "metodo": "agregar  ·  Registrar instalacion",
+                  "ejercicio": "03",
+                  "metodoNumero": 1,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M1.png",
+                  "indiceGlobal": 44
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 2: buscar  ·  Buscar instalacion",
+                  "metodo": "buscar  ·  Buscar instalacion",
+                  "ejercicio": "03",
+                  "metodoNumero": 2,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M2.png",
+                  "indiceGlobal": 45
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 3: modificar  ·  Modificar instalacion",
+                  "metodo": "modificar  ·  Modificar instalacion",
+                  "ejercicio": "03",
+                  "metodoNumero": 3,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M3.png",
+                  "indiceGlobal": 46
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 4: quitar  ·  Eliminar instalacion",
+                  "metodo": "quitar  ·  Eliminar instalacion",
+                  "ejercicio": "03",
+                  "metodoNumero": 4,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M4.png",
+                  "indiceGlobal": 47
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 5: instalaciones  ·  Mostrar instalaciones",
+                  "metodo": "instalaciones  ·  Mostrar instalaciones",
+                  "ejercicio": "03",
+                  "metodoNumero": 5,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M5.png",
+                  "indiceGlobal": 48
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 6: conectar  ·  Registrar ruta",
+                  "metodo": "conectar  ·  Registrar ruta",
+                  "ejercicio": "03",
+                  "metodoNumero": 6,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M6.png",
+                  "indiceGlobal": 49
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 7: repesar  ·  Modificar pesos",
+                  "metodo": "repesar  ·  Modificar pesos",
+                  "ejercicio": "03",
+                  "metodoNumero": 7,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M7.png",
+                  "indiceGlobal": 50
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 8: cortar  ·  Eliminar ruta",
+                  "metodo": "cortar  ·  Eliminar ruta",
+                  "ejercicio": "03",
+                  "metodoNumero": 8,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M8.png",
+                  "indiceGlobal": 51
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 9: caminos  ·  Rutas alternativas",
+                  "metodo": "caminos  ·  Rutas alternativas",
+                  "ejercicio": "03",
+                  "metodoNumero": 9,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M9.png",
+                  "indiceGlobal": 52
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 10: matriz  ·  Matriz de adyacencia",
+                  "metodo": "matriz  ·  Matriz de adyacencia",
+                  "ejercicio": "03",
+                  "metodoNumero": 10,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M10.png",
+                  "indiceGlobal": 53
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 11: lista  ·  Lista de adyacencia",
+                  "metodo": "lista  ·  Lista de adyacencia",
+                  "ejercicio": "03",
+                  "metodoNumero": 11,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M11.png",
+                  "indiceGlobal": 54
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 12: entrantes / salientes  ·  Entrantes y salientes",
+                  "metodo": "entrantes / salientes  ·  Entrantes y salientes",
+                  "ejercicio": "03",
+                  "metodoNumero": 12,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M12.png",
+                  "indiceGlobal": 55
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 13: gradoIn / gradoOut  ·  Grados de entrada y salida",
+                  "metodo": "gradoIn / gradoOut  ·  Grados de entrada y salida",
+                  "ejercicio": "03",
+                  "metodoNumero": 13,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M13.png",
+                  "indiceGlobal": 56
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 14: aisladas  ·  Instalaciones aisladas",
+                  "metodo": "aisladas  ·  Instalaciones aisladas",
+                  "ejercicio": "03",
+                  "metodoNumero": 14,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M14.png",
+                  "indiceGlobal": 57
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 15: bfs  ·  Recorrido BFS",
+                  "metodo": "bfs  ·  Recorrido BFS",
+                  "ejercicio": "03",
+                  "metodoNumero": 15,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M15.png",
+                  "indiceGlobal": 58
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 16: dfs  ·  Recorrido DFS",
+                  "metodo": "dfs  ·  Recorrido DFS",
+                  "ejercicio": "03",
+                  "metodoNumero": 16,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M16.png",
+                  "indiceGlobal": 59
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 17: dijkstra  ·  Ruta optima (Dijkstra)",
+                  "metodo": "dijkstra  ·  Ruta optima (Dijkstra)",
+                  "ejercicio": "03",
+                  "metodoNumero": 17,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M17.png",
+                  "indiceGlobal": 60
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 18: comparar  ·  Comparar criterios",
+                  "metodo": "comparar  ·  Comparar criterios",
+                  "ejercicio": "03",
+                  "metodoNumero": 18,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M18.png",
+                  "indiceGlobal": 61
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 19: inalcanzables  ·  Destinos no alcanzables",
+                  "metodo": "inalcanzables  ·  Destinos no alcanzables",
+                  "ejercicio": "03",
+                  "metodoNumero": 19,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M19.png",
+                  "indiceGlobal": 62
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 20: impactoCorte  ·  Impacto de cortar una ruta",
+                  "metodo": "impactoCorte  ·  Impacto de cortar una ruta",
+                  "ejercicio": "03",
+                  "metodoNumero": 20,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M20.png",
+                  "indiceGlobal": 63
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 21: total  ·  Total de una ruta",
+                  "metodo": "total  ·  Total de una ruta",
+                  "ejercicio": "03",
+                  "metodoNumero": 21,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M21.png",
+                  "indiceGlobal": 64
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 22: costos  ·  Comparar costos",
+                  "metodo": "costos  ·  Comparar costos",
+                  "ejercicio": "03",
+                  "metodoNumero": 22,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M22.png",
+                  "indiceGlobal": 65
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 23: ranking  ·  Instalaciones estrategicas",
+                  "metodo": "ranking  ·  Instalaciones estrategicas",
+                  "ejercicio": "03",
+                  "metodoNumero": 23,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M23.png",
+                  "indiceGlobal": 66
+                },
+                {
+                  "nombre": "Proyecto 3 (Red logistica con Dijkstra) - Método 24: reporte  ·  Reporte general",
+                  "metodo": "reporte  ·  Reporte general",
+                  "ejercicio": "03",
+                  "metodoNumero": 24,
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-algoritmos/03-M24.png",
+                  "indiceGlobal": 67
+                }
+              ]
             }
           ]
         }
