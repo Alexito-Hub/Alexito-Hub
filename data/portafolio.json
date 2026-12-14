@@ -2678,7 +2678,7 @@
               "nombre": "Desarrollo de proyectos con React",
               "tema": "Cuatro aplicaciones web con componentes, props, useState, validaciones y CRUD en memoria",
               "tipo": "proyectos",
-              "resumenChatbot": "Semana 09 de Taller VII: cuatro aplicaciones React + Vite con datos en memoria. Proyecto 01 Registro Académico Andino (estudiantes, notas y promedios), Proyecto 02 StockAndes (inventario de ferretería con alertas de stock mínimo), Proyecto 03 TechPoint (catálogo y carrito con descuentos de 5% y 10%) y Proyecto 04 Sonrisa Plena (agenda de un consultorio sin horarios duplicados). Cada proyecto tiene infografía, informe en PDF y Word, código y diseño para Figma; además hay un manual de instalación.",
+              "resumenChatbot": "Semana 09 de Taller VII: cuatro aplicaciones React + Vite con datos en memoria. Proyecto 01 Registro Académico Andino (estudiantes, notas y promedios), Proyecto 02 StockAndes (inventario de ferretería con alertas de stock mínimo), Proyecto 03 TechPoint (catálogo y carrito con descuentos de 5% y 10%) y Proyecto 04 Sonrisa Plena (agenda de un consultorio sin horarios duplicados). Cada proyecto tiene infografía, informe en PDF y Word, código y diseño para Figma; además hay un manual de instalación. Además, inicio del proyecto Auralix Academy (Semana 01 de la guía): Informe de la Semana 01 de la guía (22 páginas) y 6 infografías: desarrollo web full-stack y arquitectura cliente-servidor, JDK, Apache NetBeans, Apache Maven, MySQL y MySQL Workbench, Node.js, npm y React, con lo instalado de verdad en el equipo.",
               "explicacionTecnica": "Proyecto 01: Componentes: App, Header, StudentSummary, StudentForm, StudentSearch, StudentList, StudentItem. Métodos de arreglos: map() (actualiza solo al estudiante editado y dibuja las filas), filter() (búsqueda y eliminación), reduce() (suma de notas para el promedio), some() (detecta códigos repetidos), find() (ubica al estudiante a eliminar). Validaciones: código con formato a24010 y sin repetir; nombres y apellidos solo con letras; carrera obligatoria; nota numérica entre 0 y 20. Proyecto 02: Componentes: App, InventorySummary, ProductForm, ProductFilters, ProductTable, StockControl. Métodos de arreglos: filter() (búsqueda, categoría y productos en alerta), reduce() (valor del inventario y total de unidades), map() (actualiza el stock de un producto), some() (evita códigos repetidos), find() (producto a eliminar). Validaciones: código con formato abc-001 único; precio mayor que 0; stock entero y no negativo; la salida no puede superar el stock. Proyecto 03: Componentes: App, ProductCatalog, ProductCard, ShoppingCart, CartItem, CheckoutSummary, SaleReceipt. Métodos de arreglos: find() (ubica el producto y la línea del carrito), reduce() (subtotal y unidades), map() (cambia cantidades y descuenta stock), filter() (búsqueda y quitar del carrito). Validaciones: cantidad mínima 1; no supera el stock disponible; productos agotados no se agregan; no se confirma una venta vacía. Proyecto 04: Componentes: App, AppointmentForm, ClientField, ServiceSelector, AppointmentList, AppointmentSummary. Métodos de arreglos: some() (¿el horario ya está ocupado?), find() (precio del servicio y datos del paciente), filter() (búsqueda, fecha y estado), sort() (orden por fecha y hora), reduce() (importe total y agrupación por día). Validaciones: dni de 8 dígitos; celular de 9 dígitos que empieza con 9; fecha no pasada y sin domingos; horario libre obligatorio.",
               "proyectos": [
                 {
@@ -2852,6 +2852,56 @@
                       "subtitulo": "Sistema de Reservas y Citas"
                     }
                   ]
+                },
+                {
+                  "id": "taller-sem-9-auralix",
+                  "etiqueta": "P05",
+                  "nombre": "Auralix Academy · Fundamentos y entorno",
+                  "subtitulo": "Semana 01 de la guía: arquitectura cliente-servidor e instalación del entorno (6 infografías)",
+                  "archivos": [
+                    {
+                      "icono": "PDF",
+                      "titulo": "Informe APA",
+                      "subtitulo": "Semana 01 de la guía · PDF y Word",
+                      "verUrl": "pdfs/S09_Informe-Auralix-Semana-01-Fundamentos-y-entorno.pdf",
+                      "verTexto": "Ver PDF",
+                      "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana09-taller/S09_Informe-Auralix-Semana-01-Fundamentos-y-entorno.docx",
+                      "descargarNombre": "S09_Informe-Auralix-Semana-01-Fundamentos-y-entorno.docx",
+                      "descargarTexto": "Descargar Word"
+                    }
+                  ],
+                  "imagenes": [
+                    {
+                      "nombre": "Tema 1: Desarrollo web full-stack y arquitectura cliente-servidor",
+                      "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana09-taller/S09_Infografia-Auralix-tema-1.png",
+                      "indiceGlobal": 0
+                    },
+                    {
+                      "nombre": "Tema 2: Instalación y configuración del JDK",
+                      "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana09-taller/S09_Infografia-Auralix-tema-2.png",
+                      "indiceGlobal": 1
+                    },
+                    {
+                      "nombre": "Tema 3: Instalación y configuración de Apache NetBeans",
+                      "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana09-taller/S09_Infografia-Auralix-tema-3.png",
+                      "indiceGlobal": 2
+                    },
+                    {
+                      "nombre": "Tema 4: Apache Maven: instalación y funcionamiento",
+                      "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana09-taller/S09_Infografia-Auralix-tema-4.png",
+                      "indiceGlobal": 3
+                    },
+                    {
+                      "nombre": "Tema 5: Instalación de MySQL y MySQL Workbench",
+                      "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana09-taller/S09_Infografia-Auralix-tema-5.png",
+                      "indiceGlobal": 4
+                    },
+                    {
+                      "nombre": "Tema 6: Node.js, npm y configuración de React",
+                      "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana09-taller/S09_Infografia-Auralix-tema-6.png",
+                      "indiceGlobal": 5
+                    }
+                  ]
                 }
               ],
               "archivos": [
@@ -2871,10 +2921,10 @@
               "id": "taller-sem-10",
               "numero": 10,
               "semana": "Semana 10",
-              "nombre": "Ruta Full-Stack: 55 lecciones en infografías",
+              "nombre": "Ruta Full-Stack: 55 lecciones en infografías y diseño de la base de datos",
               "tema": "Java JDK, NetBeans, Maven, Tomcat, Spring Boot, React, MySQL y despliegue con Docker",
               "tipo": "imagenes",
-              "resumenChatbot": "Semana 10 de Taller VII: curso 'Full-Stack desde cero: construye tu propia Academia Online' en 56 infografías (índice + 55 lecciones). Ocho módulos: fundamentos y entorno, Java esencial, Maven, MySQL, backend con Spring Boot (JPA, CRUD, validaciones, BCrypt, Spring Security y JWT), Tomcat (WAR), frontend con React y producción con Docker, dominio y HTTPS. Proyecto guía academia-web inspirado en plataformaacademy.tech.",
+              "resumenChatbot": "Semana 10 de Taller VII: curso 'Full-Stack desde cero: construye tu propia Academia Online' en 56 infografías (índice + 55 lecciones). Ocho módulos: fundamentos y entorno, Java esencial, Maven, MySQL, backend con Spring Boot (JPA, CRUD, validaciones, BCrypt, Spring Security y JWT), Tomcat (WAR), frontend con React y producción con Docker, dominio y HTTPS. Proyecto guía academia-web inspirado en plataformaacademy.tech. Además, proyecto Auralix Academy (Semana 02 de la guía): Informe de la Semana 02 de la guía (22 páginas) y 5 infografías: fundamentos de bases de datos relacionales, modelo entidad-relación de la plataforma, creación de la base en MySQL, tablas con claves primarias y foráneas, y consultas INSERT, SELECT, UPDATE y DELETE.",
               "explicacionTecnica": "Cada lección tiene objetivo, analogía, tres conceptos clave, paso a paso, código de ejemplo (Java 21, Spring Boot 3, Spring Security 6 con SecurityFilterChain, React Router 7, MySQL 8, Dockerfile y docker compose), error común, tip, mini reto y su aplicación en la plataforma academia-web.",
               "archivos": [
                 {
@@ -2885,6 +2935,16 @@
                   "verTexto": "Ver en GitHub",
                   "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/Semana10_Infografias_Alessandro.zip",
                   "descargarTexto": "Descargar .zip"
+                },
+                {
+                  "icono": "PDF",
+                  "titulo": "Informe APA",
+                  "subtitulo": "Semana 02 de la guía · PDF y Word",
+                  "verUrl": "pdfs/S10_Informe-Auralix-Semana-02-Base-de-datos.pdf",
+                  "verTexto": "Ver PDF",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/S10_Informe-Auralix-Semana-02-Base-de-datos.docx",
+                  "descargarNombre": "S10_Informe-Auralix-Semana-02-Base-de-datos.docx",
+                  "descargarTexto": "Descargar Word"
                 }
               ],
               "imagenes": [
@@ -3167,6 +3227,144 @@
                   "nombre": "Lección 55: Desplegar en un servidor con dominio y HTTPS",
                   "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/S10_55-desplegar-en-un-servidor-con-dominio-y-https.png",
                   "indiceGlobal": 55
+                },
+                {
+                  "nombre": "Tema 1: Fundamentos de bases de datos relacionales",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/S10_Infografia-Auralix-tema-1.png",
+                  "indiceGlobal": 56
+                },
+                {
+                  "nombre": "Tema 2: Modelo entidad-relación de la plataforma",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/S10_Infografia-Auralix-tema-2.png",
+                  "indiceGlobal": 57
+                },
+                {
+                  "nombre": "Tema 3: Creación de la base de datos en MySQL",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/S10_Infografia-Auralix-tema-3.png",
+                  "indiceGlobal": 58
+                },
+                {
+                  "nombre": "Tema 4: Tablas, relaciones, claves primarias y foráneas",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/S10_Infografia-Auralix-tema-4.png",
+                  "indiceGlobal": 59
+                },
+                {
+                  "nombre": "Tema 5: Consultas SQL: INSERT, SELECT, UPDATE y DELETE",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana10-taller/S10_Infografia-Auralix-tema-5.png",
+                  "indiceGlobal": 60
+                }
+              ]
+            },
+            {
+              "id": "taller-sem-11",
+              "numero": 11,
+              "semana": "Semana 11",
+              "nombre": "Fundamentos de Java y Maven",
+              "tema": "Programación orientada a objetos con Java y proyectos con Apache Maven",
+              "tipo": "imagenes",
+              "resumenChatbot": "Semana 11 de Taller (Semana 03 de la Guía de Actividades), proyecto Auralix Academy: Informe de la Semana 03 de la guía (19 páginas) y 5 infografías: fundamentos de Java, clases y objetos, encapsulamiento, herencia y polimorfismo, colecciones y excepciones, y creación de proyectos con Apache Maven.",
+              "explicacionTecnica": "Ejemplos tomados del código real de la plataforma: entidades, servicios, colecciones y el pom.xml del backend.",
+              "archivos": [
+                {
+                  "icono": "PDF",
+                  "titulo": "Informe APA",
+                  "subtitulo": "Semana 03 de la guía · PDF y Word",
+                  "verUrl": "pdfs/S11_Informe-Auralix-Semana-03-Java-y-Maven.pdf",
+                  "verTexto": "Ver PDF",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana11-taller/S11_Informe-Auralix-Semana-03-Java-y-Maven.docx",
+                  "descargarNombre": "S11_Informe-Auralix-Semana-03-Java-y-Maven.docx",
+                  "descargarTexto": "Descargar Word"
+                }
+              ],
+              "imagenes": [
+                {
+                  "nombre": "Tema 1: Fundamentos de programación con Java",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana11-taller/S11_Infografia-Auralix-tema-1.png",
+                  "indiceGlobal": 0
+                },
+                {
+                  "nombre": "Tema 2: Clases, objetos, atributos y métodos",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana11-taller/S11_Infografia-Auralix-tema-2.png",
+                  "indiceGlobal": 1
+                },
+                {
+                  "nombre": "Tema 3: Encapsulamiento, herencia y polimorfismo",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana11-taller/S11_Infografia-Auralix-tema-3.png",
+                  "indiceGlobal": 2
+                },
+                {
+                  "nombre": "Tema 4: Colecciones, excepciones y programación orientada a objetos",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana11-taller/S11_Infografia-Auralix-tema-4.png",
+                  "indiceGlobal": 3
+                },
+                {
+                  "nombre": "Tema 5: Creación de proyectos Java con Apache Maven",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana11-taller/S11_Infografia-Auralix-tema-5.png",
+                  "indiceGlobal": 4
+                }
+              ]
+            },
+            {
+              "id": "taller-sem-12",
+              "numero": 12,
+              "semana": "Semana 12",
+              "nombre": "Desarrollo del Backend con Spring Boot",
+              "tema": "Spring Boot, MVC, JPA, servicios, API REST, CRUD y validaciones",
+              "tipo": "imagenes",
+              "resumenChatbot": "Semana 12 de Taller (Semana 04 de la Guía de Actividades), proyecto Auralix Academy: Informe de la Semana 04 de la guía (25 páginas) y 8 infografías: Spring Boot y el primer proyecto, estructura y patrón MVC, entidades y conexión con MySQL, repositorios Spring Data JPA, servicios, controladores REST, operaciones CRUD y validación con pruebas de API.",
+              "explicacionTecnica": "Backend en Spring Boot 4.2 con Tomcat embebido, JPA en modo validate, DTOs con validación y manejo central de errores.",
+              "archivos": [
+                {
+                  "icono": "PDF",
+                  "titulo": "Informe APA",
+                  "subtitulo": "Semana 04 de la guía · PDF y Word",
+                  "verUrl": "pdfs/S12_Informe-Auralix-Semana-04-Backend-Spring-Boot.pdf",
+                  "verTexto": "Ver PDF",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Informe-Auralix-Semana-04-Backend-Spring-Boot.docx",
+                  "descargarNombre": "S12_Informe-Auralix-Semana-04-Backend-Spring-Boot.docx",
+                  "descargarTexto": "Descargar Word"
+                }
+              ],
+              "imagenes": [
+                {
+                  "nombre": "Tema 1: Introducción a Spring Boot y el primer proyecto",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-1.png",
+                  "indiceGlobal": 0
+                },
+                {
+                  "nombre": "Tema 2: Estructura de un proyecto Spring Boot y patrón MVC",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-2.png",
+                  "indiceGlobal": 1
+                },
+                {
+                  "nombre": "Tema 3: Creación de entidades y conexión con MySQL",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-3.png",
+                  "indiceGlobal": 2
+                },
+                {
+                  "nombre": "Tema 4: Repositorios con Spring Data JPA",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-4.png",
+                  "indiceGlobal": 3
+                },
+                {
+                  "nombre": "Tema 5: Servicios y reglas de negocio",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-5.png",
+                  "indiceGlobal": 4
+                },
+                {
+                  "nombre": "Tema 6: Controladores y API REST",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-6.png",
+                  "indiceGlobal": 5
+                },
+                {
+                  "nombre": "Tema 7: Implementación de operaciones CRUD",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-7.png",
+                  "indiceGlobal": 6
+                },
+                {
+                  "nombre": "Tema 8: Validación de datos, excepciones y pruebas de API",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana12-taller/S12_Infografia-Auralix-tema-8.png",
+                  "indiceGlobal": 7
                 }
               ]
             }
@@ -3177,8 +3375,201 @@
           "dot": "U04",
           "titulo": "DESPLIEGUE CONTINUO Y EVALUACIÓN FINAL",
           "semanas": "Semanas 13 - 16",
-          "abierta": false,
-          "entregas": []
+          "abierta": true,
+          "entregas": [
+            {
+              "id": "taller-sem-13",
+              "numero": 13,
+              "semana": "Semana 13",
+              "nombre": "Desarrollo del Frontend con React",
+              "tema": "React con Vite, componentes, formularios, rutas y diseño de interfaces",
+              "tipo": "imagenes",
+              "resumenChatbot": "Semana 13 de Taller (Semana 05 de la Guía de Actividades), proyecto Auralix Academy: Informe de la Semana 05 de la guía (27 páginas) y 4 infografías: introducción a React y creación del proyecto, componentes, JSX, props y estado, formularios con eventos y validaciones, y navegación con React Router y diseño de interfaces.",
+              "explicacionTecnica": "Frontend React + Vite de Auralix Academy: sitio público, panel con barra lateral, tema claro/oscuro y diseño responsivo.",
+              "archivos": [
+                {
+                  "icono": "PDF",
+                  "titulo": "Informe APA",
+                  "subtitulo": "Semana 05 de la guía · PDF y Word",
+                  "verUrl": "pdfs/S13_Informe-Auralix-Semana-05-Frontend-React.pdf",
+                  "verTexto": "Ver PDF",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana13-taller/S13_Informe-Auralix-Semana-05-Frontend-React.docx",
+                  "descargarNombre": "S13_Informe-Auralix-Semana-05-Frontend-React.docx",
+                  "descargarTexto": "Descargar Word"
+                }
+              ],
+              "imagenes": [
+                {
+                  "nombre": "Tema 1: Introducción a React y creación del proyecto",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana13-taller/S13_Infografia-Auralix-tema-1.png",
+                  "indiceGlobal": 0
+                },
+                {
+                  "nombre": "Tema 2: Componentes, JSX, props y estado",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana13-taller/S13_Infografia-Auralix-tema-2.png",
+                  "indiceGlobal": 1
+                },
+                {
+                  "nombre": "Tema 3: Formularios, eventos y validaciones",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana13-taller/S13_Infografia-Auralix-tema-3.png",
+                  "indiceGlobal": 2
+                },
+                {
+                  "nombre": "Tema 4: Navegación con React Router y diseño de interfaces",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana13-taller/S13_Infografia-Auralix-tema-4.png",
+                  "indiceGlobal": 3
+                }
+              ]
+            },
+            {
+              "id": "taller-sem-14",
+              "numero": 14,
+              "semana": "Semana 14",
+              "nombre": "Integración Full-Stack",
+              "tema": "Conexión de React con Spring Boot y CRUD completo desde la interfaz",
+              "tipo": "imagenes",
+              "resumenChatbot": "Semana 14 de Taller (Semana 06 de la Guía de Actividades), proyecto Auralix Academy: Informe de la Semana 06 de la guía (14 páginas) y 2 infografías: conexión de React con Spring Boot mediante fetch y el CRUD completo desde React.",
+              "explicacionTecnica": "Un solo origen: Spring Boot sirve la API y el build de React; las peticiones usan cookies y protección CSRF.",
+              "archivos": [
+                {
+                  "icono": "PDF",
+                  "titulo": "Informe APA",
+                  "subtitulo": "Semana 06 de la guía · PDF y Word",
+                  "verUrl": "pdfs/S14_Informe-Auralix-Semana-06-Integracion-full-stack.pdf",
+                  "verTexto": "Ver PDF",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-taller/S14_Informe-Auralix-Semana-06-Integracion-full-stack.docx",
+                  "descargarNombre": "S14_Informe-Auralix-Semana-06-Integracion-full-stack.docx",
+                  "descargarTexto": "Descargar Word"
+                }
+              ],
+              "imagenes": [
+                {
+                  "nombre": "Tema 1: Conexión de React con Spring Boot mediante Fetch",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-taller/S14_Infografia-Auralix-tema-1.png",
+                  "indiceGlobal": 0
+                },
+                {
+                  "nombre": "Tema 2: Implementación del CRUD completo desde React",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana14-taller/S14_Infografia-Auralix-tema-2.png",
+                  "indiceGlobal": 1
+                }
+              ]
+            },
+            {
+              "id": "taller-sem-15",
+              "numero": 15,
+              "semana": "Semana 15",
+              "nombre": "Seguridad y funcionalidades avanzadas",
+              "tema": "Spring Security, JWT, roles, permisos y protección de rutas",
+              "tipo": "imagenes",
+              "resumenChatbot": "Semana 15 de Taller (Semana 07 de la Guía de Actividades), proyecto Auralix Academy: Informe de la Semana 07 de la guía (23 páginas) y 2 infografías: autenticación, autorización y roles con Spring Security y JWT, y gestión educativa con permisos y protección de rutas.",
+              "explicacionTecnica": "Inicio de sesión con Google, Microsoft y GitHub (OAuth2/OIDC), JWT propio en cookie HttpOnly, CSRF, roles y permisos releídos de la base.",
+              "archivos": [
+                {
+                  "icono": "PDF",
+                  "titulo": "Informe APA",
+                  "subtitulo": "Semana 07 de la guía · PDF y Word",
+                  "verUrl": "pdfs/S15_Informe-Auralix-Semana-07-Seguridad.pdf",
+                  "verTexto": "Ver PDF",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-taller/S15_Informe-Auralix-Semana-07-Seguridad.docx",
+                  "descargarNombre": "S15_Informe-Auralix-Semana-07-Seguridad.docx",
+                  "descargarTexto": "Descargar Word"
+                }
+              ],
+              "imagenes": [
+                {
+                  "nombre": "Tema 1: Autenticación, autorización, roles y seguridad con Spring Security y JWT",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-taller/S15_Infografia-Auralix-tema-1.png",
+                  "indiceGlobal": 0
+                },
+                {
+                  "nombre": "Tema 2: Gestión educativa, permisos y protección de rutas",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana15-taller/S15_Infografia-Auralix-tema-2.png",
+                  "indiceGlobal": 1
+                }
+              ]
+            },
+            {
+              "id": "taller-sem-16",
+              "numero": 16,
+              "semana": "Semana 16",
+              "nombre": "Pruebas y despliegue a producción",
+              "tema": "Pruebas, Docker, HTTPS y la plataforma publicada en academy.aurx.pro",
+              "tipo": "imagenes",
+              "resumenChatbot": "Semana 16 de Taller (Semana 08 de la Guía de Actividades), proyecto Auralix Academy: Informe de la Semana 08 de la guía (69 páginas, incluye el manual de usuario por rol) y 8 infografías: pruebas integrales, artefactos de producción, Docker y Docker Compose, despliegue en servidor con dominio y HTTPS. Incluye el código fuente completo y el enlace a la plataforma publicada en https://academy.aurx.pro.",
+              "explicacionTecnica": "Pruebas JUnit con MockMvc ejecutadas en el servidor, un contenedor por tecnología (frontend, backend, MySQL), HTTPS con Let's Encrypt y despliegue continuo desde GitHub.",
+              "archivos": [
+                {
+                  "icono": "PDF",
+                  "titulo": "Informe APA",
+                  "subtitulo": "Semana 08 de la guía · PDF y Word",
+                  "verUrl": "pdfs/S16_Informe-Auralix-Semana-08-Pruebas-y-despliegue.pdf",
+                  "verTexto": "Ver PDF",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Informe-Auralix-Semana-08-Pruebas-y-despliegue.docx",
+                  "descargarNombre": "S16_Informe-Auralix-Semana-08-Pruebas-y-despliegue.docx",
+                  "descargarTexto": "Descargar Word"
+                },
+                {
+                  "icono": "WEB",
+                  "titulo": "Plataforma publicada",
+                  "subtitulo": "academy.aurx.pro",
+                  "verUrl": "https://academy.aurx.pro",
+                  "verTexto": "Abrir sitio"
+                },
+                {
+                  "icono": "ZIP",
+                  "titulo": "Código fuente",
+                  "subtitulo": "Backend, frontend, BD y despliegue",
+                  "verUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/tag/semana16-taller",
+                  "verTexto": "Ver en GitHub",
+                  "descargarUrl": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_AuralixAcademy_codigo-fuente.zip",
+                  "descargarTexto": "Descargar .zip"
+                }
+              ],
+              "imagenes": [
+                {
+                  "nombre": "Tema 1: Pruebas integrales y preparación de la aplicación",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-1.png",
+                  "indiceGlobal": 0
+                },
+                {
+                  "nombre": "Tema 2: Generación de artefactos de producción",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-2.png",
+                  "indiceGlobal": 1
+                },
+                {
+                  "nombre": "Tema 3: Introducción a Docker y Docker Compose",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-3.png",
+                  "indiceGlobal": 2
+                },
+                {
+                  "nombre": "Tema 4: Contenerización de React, Spring Boot y MySQL",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-4.png",
+                  "indiceGlobal": 3
+                },
+                {
+                  "nombre": "Tema 5: Variables de entorno y persistencia de datos",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-5.png",
+                  "indiceGlobal": 4
+                },
+                {
+                  "nombre": "Tema 6: Despliegue en servidor, dominio y HTTPS",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-6.png",
+                  "indiceGlobal": 5
+                },
+                {
+                  "nombre": "Tema 7: Informe final y manual de usuario",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-7.png",
+                  "indiceGlobal": 6
+                },
+                {
+                  "nombre": "Tema 8: Entrega del código fuente",
+                  "url": "https://github.com/Alexito-Hub/Alexito-Hub/releases/download/semana16-taller/S16_Infografia-Auralix-tema-8.png",
+                  "indiceGlobal": 7
+                }
+              ]
+            }
+          ]
         }
       ]
     }
